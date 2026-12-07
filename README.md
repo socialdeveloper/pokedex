@@ -1,4 +1,4 @@
-# POC PokeAPI
+# POKEDEX
 
 Página web que busca un Pokémon por nombre o número y muestra su imagen, su sonido y sus datos básicos. Sirve como práctica de cómo un programa pide información a un servicio externo y maneja los errores cuando algo falla.
 
@@ -33,7 +33,7 @@ Piensa en un restaurante: tú haces el pedido, el mesero lo lleva a la cocina y 
 
    ```bash
    git clone [COMPLETAR: url-del-repositorio]
-   cd poke_claude
+   cd pokedex
    ```
 
 2. Crea un entorno virtual (una carpeta aislada para las librerías del proyecto):
@@ -115,14 +115,10 @@ curl -i http://localhost:8000/api/pokemon/pika.chu
 ## Estructura del proyecto
 
 ```text
-poke_claude/
+pokedex/
 ├── app.py            # Servidor Flask: entrega la página y expone /health y /api/pokemon/<nombre_o_id>
 ├── app.js            # Pide los datos a PokeAPI con fetch().then().catch() y dibuja el resultado
 ├── index.html        # Estructura y estilos de la página
 ├── requirements.txt  # Librerías de Python: Flask y requests
 └── README.md         # Este documento
 ```
-
-## Licencia
-
-[COMPLETAR: licencia]
