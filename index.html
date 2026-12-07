@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>POC PokeAPI - ADSO SENA</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; }
+    label, input, select, button { font-size: 1rem; margin: 0.25rem 0.25rem 0.25rem 0; }
+    #tarjeta { margin-top: 1rem; }
+    #media { text-align: center; }
+    #media img { width: 260px; max-width: 100%; height: auto; background: #f4f4f4; border-radius: 8px; }
+    #media audio { display: block; margin: 0.5rem auto; width: 100%; max-width: 320px; }
+    #media .aviso { color: #666; font-size: 0.9rem; margin: 0.5rem 0; }
+    #resultado { background: #f4f4f4; padding: 1rem; border-radius: 6px; white-space: pre-wrap; }
+    #resultado.error { background: #fdecea; color: #8a1c13; }
+  </style>
+</head>
+<body>
+  <h1>POC PokeAPI</h1>
+
+  <label for="pokemon">Pokémon (nombre o ID):</label>
+  <input id="pokemon" type="text" value="pikachu">
+
+  <div>
+    <button id="btn-consultar" type="button">Consultar</button>
+    <button id="btn-error" type="button">Probar error (404)</button>
+  </div>
+
+  <div id="tarjeta">
+    <div id="media"></div>
+    <pre id="resultado">Sin consultas todavía.</pre>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
